@@ -6,6 +6,14 @@ In a rapidly evolving technological landscape, the ability to write efficient, r
 
 The rationale behind the creation of this library is rooted in eliminating redundancy, enhancing consistency, and promoting best practices in software engineering. **`thalesians.adiutor`** aims to bridge the gap between domain-specific functionality and general-purpose utilities, fostering a unified ecosystem that encourages code reuse and extensibility.
 
+The word "adiutor" is Latin for "assistant". Are we being pretentious by picking a Latin word for the library name? Well, first, it is true that quidquid latine dictum sit, altum videtur. But perhaps more importantly, it's pretty difficult to make an "assistant", "utilities collection", "commons", etc., googlable without resorting to such linguistic tricks.
+
+## Installation
+
+<pre>
+pip install thalesians.adiutor
+</pre>
+
 ## Approach
 
 The library adopts a modular, extensible, and performance-oriented approach. Each module within **`thalesians.adiutor`** focuses on a specific set of utilities, such as statistical calculations, randomness, batching, and interval manipulation. The design philosophy emphasizes:
